@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "cz.dachshund.tiers.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["PlayerTabOverlayMixin", "EntityRendererMixin", "ChatComponentMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
