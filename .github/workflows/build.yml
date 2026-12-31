@@ -20,4 +20,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: DachshundTiers-mod
-          path: DachshundTiersMod/build/libs/*.jar
+          path: DachshundTiersMod/DachshundTiersMod/build/libs/*.jar
